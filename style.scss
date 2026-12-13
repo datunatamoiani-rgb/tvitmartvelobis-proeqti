@@ -1,0 +1,854 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Fira Go', sans-serif;
+    background-color: white;
+    color: midnightblue;
+}
+
+.datka {
+    background-color: black;
+    color: white;
+}
+
+/* მთავარი გვერდი */
+
+.mtavari {
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    color: white;
+
+    .fotosura {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: 0;
+    }
+
+    .dafarva {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        background-color: midnightblue;
+        opacity: 0.8;
+        z-index: 1;
+    }
+}
+
+/* ზედა მენიუ */
+
+.zeda {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 8%;
+    position: relative;
+    z-index: 2;
+
+    .niSani {
+        color: white;
+        font-size: 2rem;
+        font-weight: 800;
+        text-decoration: none;
+
+        span {
+            color: goldenrod;
+            font-size: 1rem;
+        }
+    }
+
+    .navigacia {
+        display: flex;
+        gap: 2rem;
+
+        a {
+            color: white;
+            text-decoration: none;
+            font-size: 1rem;
+            transition: 0.3s;
+
+            &:hover {
+                color: gold;
+            }
+        }
+    }
+}
+
+/* მთავარი ტექსტი */
+
+.mtavariwertili {
+    max-width: 55rem;
+    padding: 3rem 10%;
+    position: relative;
+    z-index: 2;
+
+    .weli {
+        color: gold;
+        font-size: 1rem;
+        font-weight: 700;
+        margin-bottom: 2rem;
+    }
+
+    h1 {
+        font-size: 4rem;
+        line-height: 1.4;
+        font-weight: 800;
+    }
+
+    h2 {
+        color: gold;
+        font-size: 2rem;
+        margin: 1rem 0;
+    }
+
+    .agwera {
+        max-width: 40rem;
+        color: white;
+        font-size: 1rem;
+        line-height: 2;
+        margin-bottom: 2rem;
+    }
+}
+
+/* ღილაკები */
+
+.gilakebi {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+
+    .gilaki {
+        display: inline-block;
+        padding: 1rem 2rem;
+        border-radius: 1rem;
+        text-decoration: none;
+        font-size: 1rem;
+        font-weight: 700;
+        text-align: center;
+        transition: 0.3s;
+    }
+
+    .pirveli {
+        background-color: goldenrod;
+        color: midnightblue;
+
+        &:hover {
+            background-color: gold;
+        }
+    }
+
+    .meore {
+        border: 0.1rem solid white;
+        color: white;
+
+        &:hover {
+            background-color: white;
+            color: midnightblue;
+        }
+    }
+}
+
+/* მთავარი გვერდის ქვედა ნაწილი */
+
+.qveda {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    padding: 2rem 8%;
+    position: relative;
+    z-index: 2;
+
+    span {
+        font-size: 1rem;
+        font-weight: 700;
+    }
+
+    .xazi {
+        width: 6rem;
+        height: 0.1rem;
+        background-color: gold;
+    }
+}
+
+/* საერთო სექციები */
+
+.ganyofileba {
+    padding: 6rem 10%;
+}
+
+.satauri {
+    max-width: 50rem;
+    margin-bottom: 4rem;
+
+    .patara {
+        color: goldenrod;
+        font-size: 1rem;
+        font-weight: 700;
+        margin-bottom: 1rem;
+    }
+
+    h2 {
+        font-size: 3rem;
+        margin-bottom: 2rem;
+        color: midnightblue;
+    }
+
+    p {
+        color: dimgray;
+        font-size: 1rem;
+        line-height: 2;
+    }
+}
+
+/* სკოლის ისტორია */
+
+.istoria {
+    background-color: white;
+
+    .istoriisagwera {
+        max-width: 45rem;
+    }
+}
+
+/* სტატისტიკა */
+
+.monacemebi {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+
+    .monacemiskarti {
+        background-color: whitesmoke;
+        padding: 3rem 2rem;
+        border-radius: 1rem;
+        text-align: center;
+
+        h3 {
+            color: goldenrod;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            color: dimgray;
+            font-size: 1rem;
+        }
+    }
+}
+
+/* დირექტორი */
+
+.direqtori {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    background-color: midnightblue;
+    color: white;
+    padding: 2rem;
+    border-radius: 1rem;
+    margin-top: 3rem;
+
+    .direqtorisfoto {
+        width: 5rem;
+        height: 5rem;
+        background-color: goldenrod;
+        color: midnightblue;
+        border-radius: 1rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 2rem;
+        font-weight: 800;
+    }
+
+    .direqtorisinfo {
+        p {
+            color: gold;
+            font-size: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        h3 {
+            font-size: 2rem;
+        }
+    }
+}
+
+/* სკოლის ეტაპები */
+
+.etapebi {
+    background-color: aliceblue;
+}
+
+.droebi {
+    max-width: 55rem;
+    border-left: 0.2rem solid goldenrod;
+    margin-left: 1rem;
+
+    .droebiskarti {
+        position: relative;
+        padding: 0 0 3rem 3rem;
+
+        &::before {
+            content: "";
+            position: absolute;
+            width: 1rem;
+            height: 1rem;
+            border-radius: 50%;
+            background-color: goldenrod;
+            left: -0.6rem;
+            top: 0.5rem;
+        }
+
+        .wlisnishani {
+            color: goldenrod;
+            font-size: 2rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+        }
+
+        .ambavi {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 1rem;
+
+            h3 {
+                color: midnightblue;
+                font-size: 1rem;
+                margin-bottom: 1rem;
+            }
+
+            p {
+                color: dimgray;
+                font-size: 1rem;
+                line-height: 2;
+            }
+        }
+    }
+}
+
+/* კლუბები და წრეები */
+
+.wreebi {
+    background-color: white;
+    text-align: center;
+
+    .satauri {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .wreebiskarti {
+        max-width: 40rem;
+        margin: auto;
+        padding: 3rem;
+        background-color: midnightblue;
+        color: white;
+        border-radius: 2rem;
+
+        .ricxvi {
+            color: goldenrod;
+            font-size: 4rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+        }
+
+        h3 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        p {
+            color: white;
+            font-size: 1rem;
+            line-height: 2;
+        }
+    }
+}
+
+/* ქვიზი */
+
+.quiz {
+    background-color: aliceblue;
+    text-align: center;
+
+    .patara {
+        color: goldenrod;
+        font-weight: 700;
+        font-size: 1rem;
+        margin-bottom: 1rem;
+    }
+
+    h2 {
+        color: midnightblue;
+        font-size: 3rem;
+        margin-bottom: 2rem;
+    }
+
+    .quizagwera {
+        color: dimgray;
+        font-size: 1rem;
+        line-height: 2;
+        margin-bottom: 3rem;
+    }
+
+    .quizboxi {
+        max-width: 48rem;
+        margin: auto;
+        padding: 3rem;
+        background-color: white;
+        border-radius: 1rem;
+        box-shadow: 0 0.5rem 2rem rgba(0, 0, 0, 0.06);
+
+        h3 {
+            color: midnightblue;
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+        }
+    }
+}
+
+/* საგნის არჩევა */
+
+.subjects {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.subject {
+    width: 100%;
+    padding: 1.3rem;
+    background-color: aliceblue;
+    color: midnightblue;
+    border: 0.1rem solid lightsteelblue;
+    border-radius: 0.8rem;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+
+    &:hover {
+        background-color: midnightblue;
+        color: white;
+        border-color: midnightblue;
+        transform: translateY(-2px);
+    }
+}
+
+/* თამაშის ზედა ნაწილი */
+
+.game-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+
+    h3 {
+        margin: 0 !important;
+        text-align: left;
+    }
+
+    span {
+        background-color: goldenrod;
+        color: midnightblue;
+        padding: 0.7rem 1rem;
+        border-radius: 2rem;
+        font-size: 0.85rem;
+        font-weight: 700;
+    }
+}
+
+/* პროგრესის ზოლი */
+
+.progress {
+    width: 100%;
+    height: 0.6rem;
+    background-color: whitesmoke;
+    border-radius: 2rem;
+    overflow: hidden;
+    margin-bottom: 2rem;
+
+    #progressBar {
+        width: 0;
+        height: 100%;
+        background-color: goldenrod;
+        transition: 0.3s;
+    }
+}
+
+#questionNumber {
+    color: goldenrod;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+}
+
+#questionText {
+    color: midnightblue;
+    font-size: 1.2rem;
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
+/* პასუხები */
+
+.answers {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.answer {
+    width: 100%;
+    padding: 1rem;
+    border: 0.1rem solid lightsteelblue;
+    border-radius: 0.8rem;
+    background-color: white;
+    color: midnightblue;
+    font-family: inherit;
+    font-size: 1rem;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.2s;
+
+    &:hover:not(:disabled) {
+        background-color: aliceblue;
+        border-color: goldenrod;
+    }
+
+    &:disabled {
+        cursor: default;
+        opacity: 1;
+    }
+
+    &.correct {
+        background-color: #d9f5df;
+        color: darkgreen;
+        border: 0.1rem solid green;
+        font-weight: 700;
+    }
+
+    &.wrong {
+        background-color: #ffe0e0;
+        color: darkred;
+        border: 0.1rem solid red;
+        font-weight: 700;
+    }
+}
+
+/* პასუხის შეტყობინება */
+
+#feedback {
+    margin-top: 1.5rem;
+    font-weight: 700;
+    line-height: 1.7;
+}
+
+.feedback-correct {
+    color: green;
+}
+
+.feedback-wrong {
+    color: red;
+}
+
+/* ღილაკები */
+
+.next-button,
+.back-button {
+    width: 100%;
+    padding: 1rem;
+    margin-top: 1.5rem;
+    border: none;
+    border-radius: 0.8rem;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.next-button {
+    background-color: goldenrod;
+    color: midnightblue;
+
+    &:hover {
+        background-color: gold;
+    }
+}
+
+.back-button {
+    background-color: midnightblue;
+    color: white;
+
+    &:hover {
+        background-color: steelblue;
+    }
+}
+
+/* შედეგები */
+
+#result {
+    padding: 2rem 0;
+
+    h3 {
+        color: goldenrod;
+        font-size: 2rem;
+        margin-bottom: 2rem;
+    }
+
+    p {
+        color: midnightblue;
+        font-size: 1.3rem;
+        font-weight: 700;
+        line-height: 1.7;
+    }
+}
+
+/* დამალვა */
+
+.hidden {
+    display: none !important;
+}
+
+/* ქვედა ნაწილი */
+
+.bolo {
+    background-color: midnightblue;
+    color: white;
+    text-align: center;
+    padding: 4rem 2rem;
+
+    h2 {
+        font-size: 2rem;
+        margin-bottom: 1rem;
+    }
+
+    p {
+        color: white;
+        font-size: 1rem;
+        margin-bottom: 2rem;
+    }
+
+    .boloxazi {
+        width: 6rem;
+        height: 0.1rem;
+        background-color: goldenrod;
+        margin: 2rem auto;
+    }
+
+    span {
+        color: gold;
+        font-size: 1rem;
+    }
+}
+
+/* ტელეფონებისთვის */
+
+@media (max-width: 48rem) {
+
+    .mtavari {
+        min-height: 50rem;
+    }
+
+    .zeda {
+        padding: 2rem;
+
+        .navigacia {
+            display: none;
+        }
+    }
+
+    .mtavariwertili {
+        padding: 3rem 2rem;
+
+        h1 {
+            font-size: 3rem;
+            line-height: 1.5;
+        }
+
+        h2 {
+            font-size: 2rem;
+        }
+
+        .agwera {
+            font-size: 1rem;
+        }
+    }
+
+    .gilakebi {
+        flex-direction: column;
+        gap: 1rem;
+
+        .gilaki {
+            width: 100%;
+        }
+    }
+
+    .qveda {
+        padding: 2rem;
+    }
+
+    .ganyofileba {
+        padding: 4rem 2rem;
+    }
+
+    .satauri {
+        h2 {
+            font-size: 2rem;
+        }
+    }
+
+    .monacemebi {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+
+        .monacemiskarti {
+            padding: 2rem 1rem;
+
+            h3 {
+                font-size: 2rem;
+            }
+        }
+    }
+
+    .direqtori {
+        padding: 2rem;
+        gap: 1rem;
+
+        .direqtorisfoto {
+            width: 4rem;
+            height: 4rem;
+            font-size: 1rem;
+        }
+
+        .direqtorisinfo {
+            h3 {
+                font-size: 1rem;
+            }
+        }
+    }
+
+    .droebi {
+        margin-left: 1rem;
+
+        .droebiskarti {
+            padding-left: 2rem;
+
+            .ambavi {
+                padding: 2rem 1rem;
+            }
+        }
+    }
+
+    .wreebi {
+        .wreebiskarti {
+            padding: 2rem;
+
+            .ricxvi {
+                font-size: 3rem;
+            }
+
+            h3 {
+                font-size: 2rem;
+            }
+        }
+    }
+
+    .quiz {
+        h2 {
+            font-size: 2rem;
+        }
+
+        .quizboxi {
+            padding: 2rem 1.2rem;
+        }
+    }
+
+    .game-top {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    #questionText {
+        font-size: 1rem;
+    }
+
+    .answer {
+        font-size: 0.9rem;
+    }
+
+    .bolo {
+        h2 {
+            font-size: 1rem;
+        }
+    }
+}
+
+@media (max-width: 30rem) {
+
+    .mtavariwertili {
+        h1 {
+            font-size: 2rem;
+        }
+
+        h2 {
+            font-size: 1rem;
+        }
+    }
+
+    .monacemebi {
+        grid-template-columns: 1fr 1fr;
+
+        .monacemiskarti {
+            padding: 2rem 1rem;
+
+            h3 {
+                font-size: 1rem;
+            }
+
+            p {
+                font-size: 0.9rem;
+            }
+        }
+    }
+
+    .direqtori {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .satauri {
+        h2 {
+            font-size: 2rem;
+        }
+    }
+
+    .quiz {
+        .quizboxi {
+            padding: 1.5rem 1rem;
+        }
+    }
+
+    .subject {
+        font-size: 0.9rem;
+        padding: 1rem;
+    }
+}
